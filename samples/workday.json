@@ -1,0 +1,46 @@
+{
+  "recordings": [
+    {"id": "E0", "samples": [9, 11, 12, 13, 19]},
+    {"id": "WS", "samples": [21, 22]},
+    {"id": "WL", "samples": [31, 32]},
+    {"id": "WT", "samples": [41, 42]},
+    {"id": "CS", "samples": [51, 52]},
+    {"id": "CL", "samples": [61, 62]},
+    {"id": "CT", "samples": [71, 72]}
+  ],
+  "segments": [
+    {"id": "shared", "recording": "E0", "start": 1, "end": 4},
+    {"id": "wood-short", "recording": "WS", "start": 0, "end": 2},
+    {"id": "wood-long", "recording": "WL", "start": 0, "end": 2},
+    {"id": "wood-tail", "recording": "WT", "start": 0, "end": 2},
+    {"id": "copper-short", "recording": "CS", "start": 0, "end": 2},
+    {"id": "copper-long", "recording": "CL", "start": 0, "end": 2},
+    {"id": "copper-tail", "recording": "CT", "start": 0, "end": 2}
+  ],
+  "draft": {
+    "guide": "craft",
+    "revision": "sample",
+    "stops": [
+      {
+        "id": "W",
+        "opening": [{"id": "open", "segment": "shared"}],
+        "choices": {
+          "short": [{"id": "short", "segment": "wood-short"}],
+          "long": [{"id": "long", "segment": "wood-long"}]
+        },
+        "resume": "tail",
+        "body": [{"id": "tail", "segment": "wood-tail"}]
+      },
+      {
+        "id": "C",
+        "opening": [{"id": "open", "segment": "shared"}],
+        "choices": {
+          "short": [{"id": "short", "segment": "copper-short"}],
+          "long": [{"id": "long", "segment": "copper-long"}]
+        },
+        "resume": "tail",
+        "body": [{"id": "tail", "segment": "copper-tail"}]
+      }
+    ]
+  }
+}

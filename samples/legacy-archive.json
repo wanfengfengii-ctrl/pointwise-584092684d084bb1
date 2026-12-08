@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "session": "H0",
+  "release_id": "R0",
+  "emissions": [
+    {"seq": 1, "position": "W.open", "frames": 3, "pcm": "CwAMAA0A", "source": {"recording": "E0", "start": 1, "end": 4}},
+    {"seq": 2, "position": "W.tail", "frames": 2, "pcm": "KQAqAA==", "source": {"recording": "WT", "start": 0, "end": 2}}
+  ]
+}
